@@ -1,17 +1,112 @@
-# React + Vite
+# 🍔 Burger Lab
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive restaurant website built for **Burger Lab**, a premium burger restaurant concept.
 
-Currently, two official plugins are available:
+## 📌 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Burger Lab is a frontend web project designed to provide a modern and attractive online presence for a restaurant.
 
-## React Compiler
+The website focuses on a clean user experience, modern UI design, responsive layouts, and an appealing presentation of the restaurant's menu and products.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* 🏠 Modern Hero section
+* 🍔 Restaurant menu
+* 🖼️ Food gallery
+* 📖 About section
+* 📞 Contact section
+* 📱 Fully responsive design
+* 🎨 Modern UI and animations
+* ⚡ Fast performance with Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# Burger-Lab" 
+## 🛠️ Technologies
+
+* **React.js**
+* **Vite**
+* **JavaScript**
+* **HTML5**
+* **CSS3**
+* **Material UI**
+* **Tailwind**
+
+##
+
+## 📂 Project Structure
+
+```text
+burger-lab/
+├── public/
+│   └── gallery/
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/burger-lab.git
+```
+
+Navigate to the project:
+
+```bash
+cd burger-lab
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will be available at the local URL provided by Vite.
+
+## 📦 Build for Production
+
+To create the production build:
+
+```bash
+npm run build
+```
+
+The optimized files will be generated inside the `dist/` folder.
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 📸 Preview
+
+Add screenshots of the website here:
+
+```markdown
+![Burger Lab Website](./screenshots/home.png)
+```
+
+## 🎯 Project Goal
+
+The goal of this project is to create a modern restaurant website that presents the brand, menu, and food products in an attractive and user-friendly way.
+
+## 👨‍💻 Author
+
+**Aymen Sghari**
+
+---
+
+⭐ If you like this project, feel free to give it a star!
